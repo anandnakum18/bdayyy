@@ -1,0 +1,27 @@
+.sv-parallax {
+  position: relative;
+  overflow: hidden;
+  padding: 8px 0;
+}
+
+.sv-scroller {
+  display: flex;
+  white-space: nowrap;
+  text-align: center;
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  filter: drop-shadow(0 2px 8px rgba(255, 143, 171, 0.6));
+}
+
+.sv-scroller span {
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .sv-scroller {
+    font-size: 3.5rem;
+    line-height: 4rem;
+  }
+}
